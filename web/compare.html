@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SQL pas à pas : comparaison</title>
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bar">
+    <h1>Comparer deux requêtes</h1>
+    <nav>
+      <label>Charger la question <select id="question"><option value="">aucune</option></select></label>
+      <button id="open-exam" class="quiet">Revenir aux questions</button>
+    </nav>
+  </header>
+  <main class="compare">
+    <div class="pair">
+      <section class="side-a"><h2><label for="sql-a">Requête A</label> <small id="from-a"></small></h2>
+        <div class="marked"><textarea id="sql-a" class="copy" spellcheck="false" rows="9"></textarea><pre id="marks-a" class="marks" aria-hidden="true"></pre></div>
+        <div id="error-a"></div></section>
+      <section class="side-b"><h2><label for="sql-b">Requête B</label> <small id="from-b"></small></h2>
+        <div class="marked"><textarea id="sql-b" class="copy" spellcheck="false" rows="9"></textarea><pre id="marks-b" class="marks" aria-hidden="true"></pre></div>
+        <div id="error-b"></div></section>
+    </div>
+    <div class="actions"><button id="go" class="main">Comparer</button>
+      <button id="swap">Échanger A et B</button><span id="mode-slot"></span></div>
+    <div id="result"></div>
+    <div class="pair players" id="players" hidden><section id="player-a"></section><section id="player-b"></section></div>
+  </main>
+  <script type="module" src="compare.js"></script>
+</body>
+</html>

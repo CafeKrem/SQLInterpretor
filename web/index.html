@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SQL pas à pas : questions</title>
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="exam">
+  <header class="bar">
+    <h1>SQL pas à pas</h1>
+    <nav>
+      <button id="open-course" class="quiet">Rappels de cours</button>
+      <button id="open-data" class="quiet">Tables et schéma</button>
+      <button id="open-compare" class="quiet">Comparer deux requêtes</button>
+      <button id="reset" class="quiet">Réinitialiser les données</button>
+    </nav>
+  </header>
+  <div class="layout">
+    <aside class="rail">
+      <nav id="questions" aria-label="Questions"></nav>
+    </aside>
+    <main id="sheet"></main>
+  </div>
+  <dialog id="data" class="data"></dialog>
+  <script type="module" src="exercises.js"></script>
+</body>
+</html>
